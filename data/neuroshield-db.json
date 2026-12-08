@@ -1,0 +1,1047 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "email": "marcus.chen@neuroshield.demo",
+      "passwordHash": "180c07c9645e0a3a5a4268a6dcc145bd:1a26d162f23d0ed729190114c8aba265c0ef4156d18ac7f367fc86309d52cde6cabd95e4514bf31fcfb8f05e7403a6ba1339c8f1d137d7f69a65b2204a585389",
+      "role": "admin",
+      "fullName": "Dr. Marcus Chen",
+      "phone": "(555) 204-8100",
+      "title": "Director of Clinical Operations",
+      "unit": "Hospital Administration",
+      "avatarUrl": "/src/assets/images/avatar_admin_marcus_1796758149829.jpg",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-10-09T09:15:00.000Z"
+    },
+    {
+      "id": "usr-nurse-1",
+      "email": "elena.rostova@neuroshield.demo",
+      "passwordHash": "107e49cd34a65aadd047c8220f4fc5d3:b838644d1f9dae92300d5c1ee2fdac3dd3a113a44c0be76078a9d97a2dd64b2b1d8b21030cb49940f30f974935fdc8ae5528b0a5ab7e0c939e14a91d2d7e7c3f",
+      "role": "nurse",
+      "fullName": "Elena Rostova, RN",
+      "phone": "(555) 204-8142",
+      "title": "Senior Psychiatric Nurse",
+      "unit": "Ward 3B · Serenity Care",
+      "avatarUrl": "/src/assets/images/avatar_nurse_elena_1796758149177.jpg",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-10-24T09:15:00.000Z"
+    },
+    {
+      "id": "usr-nurse-2",
+      "email": "priya.nair@neuroshield.demo",
+      "passwordHash": "8e86b8f183cc8d5d0d91a9cebadea7b9:d73782681b768e981be871b371fa0bd801ae978a0f0e2b1377898ec76b511ca82f795f777047af247ebd73c302a920532ff0643c35127198f9ae61ceddae3d91",
+      "role": "nurse",
+      "fullName": "Priya Nair, RN",
+      "phone": "(555) 204-8188",
+      "title": "Clinical Safety Nurse",
+      "unit": "Ward 2A · Stabilization",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-08T09:15:00.000Z"
+    },
+    {
+      "id": "usr-pat-1",
+      "email": "sarah.jenkins@neuroshield.demo",
+      "passwordHash": "8a17c70a505e3aa1709757413d74f4ad:76a3b7a83058611fee85384f67090e09d92eb593ffb6dd65d8bb791bdc170b8c8aeb36586a6a011793c82453d9ef4dd1ee974e74a5bc46a920a65e1958f2ea7c",
+      "role": "patient",
+      "fullName": "Sarah Jenkins",
+      "phone": "(555) 489-2310",
+      "dob": "1997-04-18",
+      "avatarUrl": "/src/assets/images/avatar_patient_sarah_1796758151123.jpg",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-24T09:15:00.000Z"
+    },
+    {
+      "id": "usr-pat-2",
+      "email": "daniel.brooks@neuroshield.demo",
+      "passwordHash": "31a33c187ae0946bd366b0ad4966ff4c:325bcd03202e8d6acbfaa7801c24cf0eeb07f0d5eb36175efc1ca0bfd20e88e4d7aeefd6b020701ce7ddeab98bbe2ced56eef749e3b58b7de807d39d0ec2ab73",
+      "role": "patient",
+      "fullName": "Daniel Brooks",
+      "phone": "(555) 489-7741",
+      "dob": "1988-09-02",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-26T09:15:00.000Z"
+    },
+    {
+      "id": "usr-pat-3",
+      "email": "amara.okafor@neuroshield.demo",
+      "passwordHash": "c28dd29de18923bfa896a892cf3a3a57:c7aa2e8039973049f44b6c8b22b93968c21b0c5d2d09cebf378f6417462424e498ea2611619738a3ac87dc0f86ca927426d4e2260cad3946852c4a09ece55e2d",
+      "role": "patient",
+      "fullName": "Amara Okafor",
+      "phone": "(555) 489-5509",
+      "dob": "1993-11-24",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "usr-pat-4",
+      "email": "lucas.meyer@neuroshield.demo",
+      "passwordHash": "384b7df83610a2b7cfeaf0ba03684173:95b240634a9f7c705229fd04b8b8f9d19ceae16819c18c9acb94be22af7034f04626764a9a108ab880273d62119e291e7da8bf496516b227ea8cbebb1c80216a",
+      "role": "patient",
+      "fullName": "Lucas Meyer",
+      "phone": "(555) 489-9920",
+      "dob": "1979-02-14",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "usr-cg-1",
+      "email": "david.jenkins@neuroshield.demo",
+      "passwordHash": "e508100810daa1e3fcf05d25a10f62f0:50c25098b445fe9aab5d202a78bfdc0e55b79a11096f36b7b5443626a0c659cf80a147ba2e278d51d50460806658f50971aff74ddd22482a2ed8833d72966488",
+      "role": "caregiver",
+      "fullName": "David Jenkins",
+      "phone": "(555) 489-2311",
+      "title": "Authorized Family Caregiver",
+      "active": true,
+      "consentAccepted": true,
+      "createdAt": "2026-11-24T09:15:00.000Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat-101",
+      "userId": "usr-pat-1",
+      "patientCode": "NS-P101",
+      "fullName": "Sarah Jenkins",
+      "email": "sarah.jenkins@neuroshield.demo",
+      "phone": "(555) 489-2310",
+      "dob": "1997-04-18",
+      "unit": "Ward 3B · Serenity Care",
+      "room": "304",
+      "assignedNurseId": "usr-nurse-1",
+      "wearableId": "dev-402",
+      "status": "Stable",
+      "lastCheckInAt": "2026-12-08T16:36:06.335Z",
+      "baselineRestlessness": 22,
+      "baselineInactivityMin": 45,
+      "active": true,
+      "consentAccepted": true
+    },
+    {
+      "id": "pat-102",
+      "userId": "usr-pat-2",
+      "patientCode": "NS-P102",
+      "fullName": "Daniel Brooks",
+      "email": "daniel.brooks@neuroshield.demo",
+      "phone": "(555) 489-7741",
+      "dob": "1988-09-02",
+      "unit": "Ward 3B · Serenity Care",
+      "room": "308",
+      "assignedNurseId": "usr-nurse-1",
+      "wearableId": "dev-409",
+      "status": "Alert Active",
+      "lastCheckInAt": "2026-12-08T12:36:06.335Z",
+      "baselineRestlessness": 25,
+      "baselineInactivityMin": 50,
+      "active": true,
+      "consentAccepted": true
+    },
+    {
+      "id": "pat-103",
+      "userId": "usr-pat-3",
+      "patientCode": "NS-P103",
+      "fullName": "Amara Okafor",
+      "email": "amara.okafor@neuroshield.demo",
+      "phone": "(555) 489-5509",
+      "dob": "1993-11-24",
+      "unit": "Ward 3B · Serenity Care",
+      "room": "311",
+      "assignedNurseId": "usr-nurse-1",
+      "wearableId": "dev-415",
+      "status": "Attention Required",
+      "lastCheckInAt": "2026-12-07T16:36:06.335Z",
+      "baselineRestlessness": 20,
+      "baselineInactivityMin": 40,
+      "active": true,
+      "consentAccepted": true
+    },
+    {
+      "id": "pat-104",
+      "userId": "usr-pat-4",
+      "patientCode": "NS-P104",
+      "fullName": "Lucas Meyer",
+      "email": "lucas.meyer@neuroshield.demo",
+      "phone": "(555) 489-9920",
+      "dob": "1979-02-14",
+      "unit": "Ward 2A · Stabilization",
+      "room": "205",
+      "assignedNurseId": "usr-nurse-2",
+      "wearableId": "dev-421",
+      "status": "Offline",
+      "lastCheckInAt": "2026-12-08T01:36:06.335Z",
+      "baselineRestlessness": 24,
+      "baselineInactivityMin": 55,
+      "active": true,
+      "consentAccepted": true
+    }
+  ],
+  "caregiverLinks": [
+    {
+      "id": "cg-link-1",
+      "caregiverUserId": "usr-cg-1",
+      "patientId": "pat-101",
+      "relationship": "Spouse · Primary Authorized Contact",
+      "authorizedScopes": [
+        "status",
+        "checkins",
+        "alerts"
+      ],
+      "active": true
+    }
+  ],
+  "wearables": [
+    {
+      "id": "dev-402",
+      "deviceCode": "NS-B402",
+      "patientId": "pat-101",
+      "batteryPct": 86,
+      "connectionStatus": "Simulated",
+      "firmwareVersion": "2.4.1-sim",
+      "lastSyncAt": "2026-12-08T19:30:06.335Z",
+      "simulationMode": true,
+      "sensorAvailability": {
+        "accelerometer": true,
+        "motionCadence": true,
+        "inactivityTimer": true,
+        "wearDetection": true
+      }
+    },
+    {
+      "id": "dev-409",
+      "deviceCode": "NS-B409",
+      "patientId": "pat-102",
+      "batteryPct": 72,
+      "connectionStatus": "Simulated",
+      "firmwareVersion": "2.4.1-sim",
+      "lastSyncAt": "2026-12-08T19:33:06.335Z",
+      "simulationMode": true,
+      "sensorAvailability": {
+        "accelerometer": true,
+        "motionCadence": true,
+        "inactivityTimer": true,
+        "wearDetection": true
+      }
+    },
+    {
+      "id": "dev-415",
+      "deviceCode": "NS-B415",
+      "patientId": "pat-103",
+      "batteryPct": 64,
+      "connectionStatus": "Simulated",
+      "firmwareVersion": "2.4.1-sim",
+      "lastSyncAt": "2026-12-08T19:18:06.335Z",
+      "simulationMode": true,
+      "sensorAvailability": {
+        "accelerometer": true,
+        "motionCadence": true,
+        "inactivityTimer": true,
+        "wearDetection": true
+      }
+    },
+    {
+      "id": "dev-421",
+      "deviceCode": "NS-B421",
+      "patientId": "pat-104",
+      "batteryPct": 19,
+      "connectionStatus": "Disconnected",
+      "firmwareVersion": "2.4.0-sim",
+      "lastSyncAt": "2026-12-08T14:24:06.335Z",
+      "simulationMode": true,
+      "sensorAvailability": {
+        "accelerometer": false,
+        "motionCadence": false,
+        "inactivityTimer": true,
+        "wearDetection": false
+      }
+    }
+  ],
+  "sensorReadings": [
+    {
+      "id": "sr-pat-101-11",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T08:36:06.335Z",
+      "movementIndex": 47,
+      "restlessnessScore": 27,
+      "inactivityMinutes": 48,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-10",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T09:36:06.335Z",
+      "movementIndex": 58,
+      "restlessnessScore": 22,
+      "inactivityMinutes": 39,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-9",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T10:36:06.335Z",
+      "movementIndex": 51,
+      "restlessnessScore": 29,
+      "inactivityMinutes": 30,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-8",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T11:36:06.335Z",
+      "movementIndex": 44,
+      "restlessnessScore": 24,
+      "inactivityMinutes": 46,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-7",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T12:36:06.335Z",
+      "movementIndex": 55,
+      "restlessnessScore": 31,
+      "inactivityMinutes": 37,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-6",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T13:36:06.335Z",
+      "movementIndex": 48,
+      "restlessnessScore": 26,
+      "inactivityMinutes": 28,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-5",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T14:36:06.335Z",
+      "movementIndex": 59,
+      "restlessnessScore": 21,
+      "inactivityMinutes": 44,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-4",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T15:36:06.335Z",
+      "movementIndex": 52,
+      "restlessnessScore": 28,
+      "inactivityMinutes": 35,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-3",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T16:36:06.335Z",
+      "movementIndex": 45,
+      "restlessnessScore": 23,
+      "inactivityMinutes": 26,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-2",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T17:36:06.335Z",
+      "movementIndex": 56,
+      "restlessnessScore": 30,
+      "inactivityMinutes": 42,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-1",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T18:36:06.335Z",
+      "movementIndex": 49,
+      "restlessnessScore": 25,
+      "inactivityMinutes": 33,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-101-0",
+      "wearableId": "dev-402",
+      "patientId": "pat-101",
+      "timestamp": "2026-12-08T19:36:06.335Z",
+      "movementIndex": 42,
+      "restlessnessScore": 20,
+      "inactivityMinutes": 24,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-11",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T08:36:06.335Z",
+      "movementIndex": 47,
+      "restlessnessScore": 27,
+      "inactivityMinutes": 48,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-10",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T09:36:06.335Z",
+      "movementIndex": 58,
+      "restlessnessScore": 22,
+      "inactivityMinutes": 39,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-9",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T10:36:06.335Z",
+      "movementIndex": 51,
+      "restlessnessScore": 29,
+      "inactivityMinutes": 30,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-8",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T11:36:06.335Z",
+      "movementIndex": 44,
+      "restlessnessScore": 24,
+      "inactivityMinutes": 46,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-7",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T12:36:06.335Z",
+      "movementIndex": 55,
+      "restlessnessScore": 31,
+      "inactivityMinutes": 37,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-6",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T13:36:06.335Z",
+      "movementIndex": 48,
+      "restlessnessScore": 26,
+      "inactivityMinutes": 28,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-5",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T14:36:06.335Z",
+      "movementIndex": 59,
+      "restlessnessScore": 21,
+      "inactivityMinutes": 44,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-4",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T15:36:06.335Z",
+      "movementIndex": 52,
+      "restlessnessScore": 28,
+      "inactivityMinutes": 35,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-3",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T16:36:06.335Z",
+      "movementIndex": 45,
+      "restlessnessScore": 23,
+      "inactivityMinutes": 26,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-2",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T17:36:06.335Z",
+      "movementIndex": 86,
+      "restlessnessScore": 74,
+      "inactivityMinutes": 8,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-1",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T18:36:06.335Z",
+      "movementIndex": 82,
+      "restlessnessScore": 79,
+      "inactivityMinutes": 8,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-102-0",
+      "wearableId": "dev-409",
+      "patientId": "pat-102",
+      "timestamp": "2026-12-08T19:36:06.335Z",
+      "movementIndex": 78,
+      "restlessnessScore": 84,
+      "inactivityMinutes": 8,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-11",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T08:36:06.335Z",
+      "movementIndex": 47,
+      "restlessnessScore": 27,
+      "inactivityMinutes": 48,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-10",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T09:36:06.335Z",
+      "movementIndex": 58,
+      "restlessnessScore": 22,
+      "inactivityMinutes": 39,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-9",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T10:36:06.335Z",
+      "movementIndex": 51,
+      "restlessnessScore": 29,
+      "inactivityMinutes": 30,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-8",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T11:36:06.335Z",
+      "movementIndex": 44,
+      "restlessnessScore": 24,
+      "inactivityMinutes": 46,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-7",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T12:36:06.335Z",
+      "movementIndex": 55,
+      "restlessnessScore": 31,
+      "inactivityMinutes": 37,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-6",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T13:36:06.335Z",
+      "movementIndex": 48,
+      "restlessnessScore": 26,
+      "inactivityMinutes": 28,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-5",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T14:36:06.335Z",
+      "movementIndex": 59,
+      "restlessnessScore": 21,
+      "inactivityMinutes": 44,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-4",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T15:36:06.335Z",
+      "movementIndex": 52,
+      "restlessnessScore": 28,
+      "inactivityMinutes": 35,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-3",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T16:36:06.335Z",
+      "movementIndex": 45,
+      "restlessnessScore": 23,
+      "inactivityMinutes": 26,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-2",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T17:36:06.335Z",
+      "movementIndex": 56,
+      "restlessnessScore": 30,
+      "inactivityMinutes": 42,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-1",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T18:36:06.335Z",
+      "movementIndex": 12,
+      "restlessnessScore": 18,
+      "inactivityMinutes": 135,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-103-0",
+      "wearableId": "dev-415",
+      "patientId": "pat-103",
+      "timestamp": "2026-12-08T19:36:06.335Z",
+      "movementIndex": 12,
+      "restlessnessScore": 18,
+      "inactivityMinutes": 135,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-11",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T08:36:06.335Z",
+      "movementIndex": 47,
+      "restlessnessScore": 27,
+      "inactivityMinutes": 48,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-10",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T09:36:06.335Z",
+      "movementIndex": 58,
+      "restlessnessScore": 22,
+      "inactivityMinutes": 39,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-9",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T10:36:06.335Z",
+      "movementIndex": 51,
+      "restlessnessScore": 29,
+      "inactivityMinutes": 30,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-8",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T11:36:06.335Z",
+      "movementIndex": 44,
+      "restlessnessScore": 24,
+      "inactivityMinutes": 46,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-7",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T12:36:06.335Z",
+      "movementIndex": 55,
+      "restlessnessScore": 31,
+      "inactivityMinutes": 37,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-6",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T13:36:06.335Z",
+      "movementIndex": 48,
+      "restlessnessScore": 26,
+      "inactivityMinutes": 28,
+      "wearContact": true,
+      "isSimulated": true
+    },
+    {
+      "id": "sr-pat-104-5",
+      "wearableId": "dev-421",
+      "patientId": "pat-104",
+      "timestamp": "2026-12-08T14:36:06.335Z",
+      "movementIndex": 59,
+      "restlessnessScore": 21,
+      "inactivityMinutes": 44,
+      "wearContact": true,
+      "isSimulated": true
+    }
+  ],
+  "dailyCheckIns": [
+    {
+      "id": "ci-101-0",
+      "patientId": "pat-101",
+      "mood": "Good",
+      "notes": "Slept more steadily last night and attended morning group session.",
+      "skipped": false,
+      "createdAt": "2026-12-08T16:36:06.336Z"
+    },
+    {
+      "id": "ci-101-1",
+      "patientId": "pat-101",
+      "mood": "Okay",
+      "notes": "Mild afternoon fatigue after walking outdoors.",
+      "skipped": false,
+      "createdAt": "2026-12-07T10:15:00.000Z"
+    },
+    {
+      "id": "ci-101-2",
+      "patientId": "pat-101",
+      "mood": "Good",
+      "notes": "Feeling calm after family call.",
+      "skipped": false,
+      "createdAt": "2026-12-06T09:15:00.000Z"
+    },
+    {
+      "id": "ci-101-3",
+      "patientId": "pat-101",
+      "mood": "Great",
+      "notes": "Quiet evening, breathing exercises helped.",
+      "skipped": false,
+      "createdAt": "2026-12-05T09:15:00.000Z"
+    },
+    {
+      "id": "ci-102-0",
+      "patientId": "pat-102",
+      "mood": "Not Good",
+      "notes": "Difficulty settling down around midnight.",
+      "skipped": false,
+      "createdAt": "2026-12-08T12:36:06.336Z"
+    },
+    {
+      "id": "ci-102-1",
+      "patientId": "pat-102",
+      "mood": "Okay",
+      "notes": "Restless pacing earlier in the day.",
+      "skipped": false,
+      "createdAt": "2026-12-07T11:15:00.000Z"
+    },
+    {
+      "id": "ci-103-1",
+      "patientId": "pat-103",
+      "mood": "Okay",
+      "notes": "Resting in room after lunch.",
+      "skipped": false,
+      "createdAt": "2026-12-07T16:36:06.336Z"
+    },
+    {
+      "id": "ci-104-1",
+      "patientId": "pat-104",
+      "mood": "Good",
+      "notes": "Band felt slightly loose; requested strap check.",
+      "skipped": false,
+      "createdAt": "2026-12-08T01:36:06.336Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt-501",
+      "patientId": "pat-102",
+      "patientCode": "NS-P102",
+      "patientName": "Daniel Brooks",
+      "wearableId": "dev-409",
+      "category": "Increased restlessness indicator",
+      "priority": "High",
+      "status": "New",
+      "triggerTimestamp": "2026-12-08T19:06:06.336Z",
+      "sensorIndicators": {
+        "movementIndex": 82,
+        "restlessnessScore": 84,
+        "inactivityMinutes": 8,
+        "baselineRestlessness": 25
+      },
+      "explanation": "Movement activity and restlessness indicators have differed from the configured baseline (25 → 84) during the monitored period. A staff review is recommended.",
+      "assignedNurseId": "usr-nurse-1",
+      "assignedNurseName": "Elena Rostova, RN",
+      "acknowledgedBy": null,
+      "resolutionNotes": "",
+      "humanFeedback": null,
+      "updatedAt": "2026-12-08T19:06:06.336Z"
+    },
+    {
+      "id": "alt-502",
+      "patientId": "pat-103",
+      "patientCode": "NS-P103",
+      "patientName": "Amara Okafor",
+      "wearableId": "dev-415",
+      "category": "Extended inactivity",
+      "priority": "Medium",
+      "status": "Under Review",
+      "triggerTimestamp": "2026-12-08T18:06:06.336Z",
+      "sensorIndicators": {
+        "movementIndex": 12,
+        "restlessnessScore": 18,
+        "inactivityMinutes": 135,
+        "baselineRestlessness": 20
+      },
+      "explanation": "Extended low-movement interval (135 min) and missed daily check-in window (>24h) detected relative to configured thresholds. Nurse check-in recommended.",
+      "assignedNurseId": "usr-nurse-1",
+      "assignedNurseName": "Elena Rostova, RN",
+      "acknowledgedBy": "Elena Rostova, RN",
+      "resolutionNotes": "Rounding on Room 311 to verify comfort and check-in.",
+      "humanFeedback": "helpful",
+      "updatedAt": "2026-12-08T18:30:06.336Z"
+    },
+    {
+      "id": "alt-503",
+      "patientId": "pat-104",
+      "patientCode": "NS-P104",
+      "patientName": "Lucas Meyer",
+      "wearableId": "dev-421",
+      "category": "Wearable disconnected",
+      "priority": "Medium",
+      "status": "Acknowledged",
+      "triggerTimestamp": "2026-12-08T14:36:06.336Z",
+      "sensorIndicators": {
+        "movementIndex": 0,
+        "restlessnessScore": 0,
+        "inactivityMinutes": 300,
+        "baselineRestlessness": 24
+      },
+      "explanation": "Wearable band NS-B421 has not synchronized within the configured connectivity window and battery is low (19%). Please inspect device fit and charging.",
+      "assignedNurseId": "usr-nurse-2",
+      "assignedNurseName": "Priya Nair, RN",
+      "acknowledgedBy": "Priya Nair, RN",
+      "resolutionNotes": "Replacement charging dock scheduled at nurse station.",
+      "humanFeedback": null,
+      "updatedAt": "2026-12-08T15:24:06.336Z"
+    },
+    {
+      "id": "alt-504",
+      "patientId": "pat-101",
+      "patientCode": "NS-P101",
+      "patientName": "Sarah Jenkins",
+      "wearableId": "dev-402",
+      "category": "Unusual movement pattern",
+      "priority": "Low",
+      "status": "Resolved",
+      "triggerTimestamp": "2026-12-06T22:15:00.000Z",
+      "sensorIndicators": {
+        "movementIndex": 61,
+        "restlessnessScore": 58,
+        "inactivityMinutes": 12,
+        "baselineRestlessness": 22
+      },
+      "explanation": "Brief evening movement elevation noted outside daytime baseline. Reviewed with patient during evening rounds.",
+      "assignedNurseId": "usr-nurse-1",
+      "assignedNurseName": "Elena Rostova, RN",
+      "acknowledgedBy": "Elena Rostova, RN",
+      "resolutionNotes": "Confirmed patient was completing evening stretching routine. Baseline stable.",
+      "humanFeedback": "false_positive",
+      "updatedAt": "2026-12-06T22:15:00.000Z"
+    }
+  ],
+  "alertReviews": [
+    {
+      "id": "rev-1",
+      "alertId": "alt-502",
+      "actorUserId": "usr-nurse-1",
+      "actorName": "Elena Rostova, RN",
+      "fromStatus": "New",
+      "toStatus": "Acknowledged",
+      "note": "Reviewed telemetry timeline and missed check-in flag.",
+      "timestamp": "2026-12-08T18:18:06.336Z"
+    },
+    {
+      "id": "rev-2",
+      "alertId": "alt-502",
+      "actorUserId": "usr-nurse-1",
+      "actorName": "Elena Rostova, RN",
+      "fromStatus": "Acknowledged",
+      "toStatus": "Under Review",
+      "note": "Rounding on Room 311 to verify comfort and check-in.",
+      "timestamp": "2026-12-08T18:30:06.336Z"
+    },
+    {
+      "id": "rev-3",
+      "alertId": "alt-504",
+      "actorUserId": "usr-nurse-1",
+      "actorName": "Elena Rostova, RN",
+      "fromStatus": "Under Review",
+      "toStatus": "Resolved",
+      "note": "Confirmed patient was completing evening stretching routine. Baseline stable.",
+      "timestamp": "2026-12-06T22:15:00.000Z"
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-1",
+      "patientId": "pat-101",
+      "authorUserId": "usr-nurse-1",
+      "authorName": "Elena Rostova, RN",
+      "note": "Morning check-in completed calmly. Patient engaged well in art therapy and wearable fit verified.",
+      "createdAt": "2026-12-08T17:06:06.336Z"
+    },
+    {
+      "id": "obs-2",
+      "patientId": "pat-102",
+      "authorUserId": "usr-nurse-1",
+      "authorName": "Elena Rostova, RN",
+      "note": "Patient reported difficulty resting overnight; increased observation cadence scheduled.",
+      "createdAt": "2026-12-08T13:36:06.336Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "recipientUserId": "usr-nurse-1",
+      "title": "Pattern Review Requested: Daniel Brooks",
+      "message": "Restlessness indicator exceeded configured baseline on NS-B409.",
+      "category": "alert",
+      "read": false,
+      "createdAt": "2026-12-08T19:06:06.336Z"
+    },
+    {
+      "id": "notif-2",
+      "recipientUserId": "usr-nurse-1",
+      "title": "Missed Check-in Window: Amara Okafor",
+      "message": "Daily check-in has not been logged within the 24-hour window.",
+      "category": "checkin",
+      "read": false,
+      "createdAt": "2026-12-08T18:06:06.336Z"
+    },
+    {
+      "id": "notif-3",
+      "recipientUserId": "usr-pat-1",
+      "title": "Check-in Logged",
+      "message": "Thank you for completing your daily wellness check-in. Your care team has received your update.",
+      "category": "checkin",
+      "read": true,
+      "createdAt": "2026-12-08T16:36:06.336Z"
+    },
+    {
+      "id": "notif-4",
+      "recipientUserId": "usr-pat-1",
+      "title": "Authorized Caregiver Sync",
+      "message": "Your status summary remains shared with David Jenkins per your active consent settings.",
+      "category": "system",
+      "read": false,
+      "createdAt": "2026-12-08T07:36:06.336Z"
+    },
+    {
+      "id": "notif-5",
+      "recipientUserId": "usr-cg-1",
+      "title": "Sarah Jenkins · Status Update",
+      "message": "Sarah completed her daily check-in (\"Good\") and her wearable connection remains active.",
+      "category": "checkin",
+      "read": false,
+      "createdAt": "2026-12-08T16:36:06.336Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-ed816731",
+      "timestamp": "2026-12-08T19:36:11.639Z",
+      "actorUserId": "usr-nurse-1",
+      "actorName": "Elena Rostova, RN",
+      "actorRole": "nurse",
+      "action": "USER_SIGN_IN",
+      "targetType": "session",
+      "targetId": "usr-nurse-1",
+      "details": "Signed in via nurse portal."
+    },
+    {
+      "id": "aud-1",
+      "actorUserId": "usr-nurse-1",
+      "actorName": "Elena Rostova, RN",
+      "actorRole": "nurse",
+      "action": "ALERT_STATUS_UPDATED",
+      "targetType": "alert",
+      "targetId": "alt-502",
+      "details": "Updated alert status from Acknowledged to Under Review for Amara Okafor.",
+      "timestamp": "2026-12-08T18:30:06.336Z"
+    },
+    {
+      "id": "aud-2",
+      "actorUserId": "usr-admin-1",
+      "actorName": "Dr. Marcus Chen",
+      "actorRole": "admin",
+      "action": "THRESHOLD_CONFIG_VERIFIED",
+      "targetType": "settings",
+      "targetId": "SJBC-01",
+      "details": "Confirmed Ward 3B restlessness threshold at 65 and inactivity threshold at 120 minutes.",
+      "timestamp": "2026-12-07T14:15:00.000Z"
+    }
+  ],
+  "settings": {
+    "hospitalName": "Saint Jude Behavioral Care Center",
+    "facilityCode": "SJBC-01 (Demo Facility)",
+    "supportPhone": "(555) 204-8000",
+    "restlessnessThreshold": 65,
+    "inactivityThresholdMinutes": 120,
+    "missedCheckInHours": 24,
+    "notifyCaregiversOnHighAlert": true,
+    "simulationDefault": true
+  },
+  "demoRequests": [],
+  "passwordResets": []
+}

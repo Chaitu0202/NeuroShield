@@ -1,0 +1,6 @@
+{
+  "name": "NEUROSHIELD",
+  "description": "AI-assisted wearable safety-support ecosystem for supervised mental healthcare environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
